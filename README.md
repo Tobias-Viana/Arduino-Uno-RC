@@ -1,35 +1,23 @@
-# Arduino - Guia de Instalação e Uso
 
-## Pré-requisitos
+# Circuito RC com Arduino
 
-- Computador com Windows, macOS ou Linux
-- Cabo USB para conectar o Arduino
-- Placa Arduino (Arduino Uno recomendado)
+## Introdução
 
-## Instalação do Arduino IDE
+Um circuito RC (Resistor-Capacitor) é um circuito elétrico composto por um resistor e um capacitor. Este tipo de circuito é fundamental no estudo de eletrônica, pois demonstra o comportamento de carga e descarga de um capacitor através de um resistor. O circuito RC tem diversas aplicações práticas, como filtros de frequência, temporizadores e circuitos de acoplamento/desacoplamento.
 
-### 1. Download
-1. Acesse o site oficial: https://www.arduino.cc/en/software
-2. Baixe a versão mais recente do Arduino IDE para seu sistema operacional
-3. Execute o instalador e siga as instruções na tela
+Neste projeto, utilizamos um Arduino Uno para monitorar e controlar um circuito RC, permitindo-nos observar e medir o processo de carga e descarga do capacitor em tempo real.
 
-### 2. Configuração Inicial
-1. Abra o Arduino IDE
-2. Conecte seu Arduino ao computador via cabo USB
-3. Vá em **Ferramentas > Placa** e selecione seu modelo de Arduino (ex: Arduino Uno)
-4. Vá em **Ferramentas > Porta** e selecione a porta COM onde o Arduino está conectado
+## Componentes Utilizados
 
-## Como Executar o Código
+| Componente | Quantidade | Descrição |
+|------------|------------|-----------|
+| Arduino Uno | 1 | Microcontrolador para controle e monitoramento |
+| Capacitor | 1 | Componente para armazenamento de carga elétrica |
+| Resistor | 2 | Componente para limitar a corrente elétrica |
+| Interruptor | 1 | Controle manual do circuito |
+| Jumpers | Vários | Cabos para conexões elétricas |
 
-### 1. Carregar o Código
-1. Abra o arquivo `.ino` no Arduino IDE
-2. Clique no botão **Verificar** (✓) para compilar o código
-3. Se não houver erros, clique no botão **Carregar** (→) para enviar o código ao Arduino
-4. Aguarde a mensagem "Carregamento concluído"
 
-### 2. Monitorar a Execução
-- Para ver mensagens do código, abra o **Monitor Serial** em **Ferramentas > Monitor Serial**
-- Certifique-se que a velocidade (baud rate) está configurada corretamente (geralmente 9600)
 
 ## Projetos
 
@@ -42,8 +30,16 @@
 
 ![Código no Tinkercad](assets/Tinkercad.png)
 
-## Recursos Adicionais
+### Resultado no Gráfico
 
-- [Documentação oficial do Arduino](https://docs.arduino.cc/)
-- [Tutoriais Arduino](https://www.arduino.cc/en/Tutorial/HomePage)
-- [Tinkercad Circuits](https://www.tinkercad.com/circuits)
+![Gráfico de Carga e Descarga](assets/grafico.png)
+
+O gráfico acima demonstra o comportamento característico de um circuito RC, onde podemos observar dois processos fundamentais:
+
+1. **Processo de Carga**: A curva ascendente mostra o capacitor sendo carregado, seguindo uma função exponencial. Inicialmente, a taxa de carga é alta e vai diminuindo gradualmente até atingir a tensão máxima do circuito.
+
+2. **Processo de Descarga**: A curva descendente representa a descarga do capacitor, também seguindo um comportamento exponencial. A tensão decresce rapidamente no início e depois mais lentamente, aproximando-se de zero.
+
+## Conclusão
+
+O circuito RC com Arduino demonstra de forma prática conceitos importantes de eletrônica, como constante de tempo RC, carga e descarga de capacitores, e a interação entre componentes passivos. Este projeto serve como uma excelente ferramenta educacional para entender o comportamento de circuitos RC e sua aplicação em sistemas eletrônicos reais. Através do Arduino, podemos visualizar e analisar esses fenômenos de forma interativa e precisa.
